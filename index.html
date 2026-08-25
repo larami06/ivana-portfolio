@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio artístico de Ivana Miranda." />
+    <title>Ivana Miranda. — Artista Visual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="topo">
+      <a class="brand" href="#obras" aria-label="Ir para todas as obras">Ivana Miranda</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">
+        <span class="sr-only">Abrir menu</span><span></span><span></span>
+      </button>
+      <nav id="main-navigation" class="main-nav" aria-label="Navegação principal">
+        <a class="nav-link is-active" href="#obras" data-view="gallery" data-filter="Todos">Todas as Obras</a>
+        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Tinta a Óleo">Tinta a Óleo</a>
+        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Aquarela">Aquarela</a>
+        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Desenho">Desenho</a>
+        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Tinta Acrílica">Tinta Acrílica</a>
+        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Guache">Guache</a>
+        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Escultura">Escultura</a>
+        <a class="nav-link" href="#sobre" data-view="about">Sobre Mim</a>
+        <a class="nav-link" href="#contato" data-view="contact">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="obras" class="view gallery-view is-visible" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="eyebrow">Seleção de trabalhos</p>
+          <h1 id="gallery-title">Todas as Obras</h1>
+          <p id="results-count" class="results-count" aria-live="polite"></p>
+        </div>
+        <div id="gallery" class="gallery" aria-live="polite"></div>
+      </section>
+
+      <section id="sobre" class="view text-view" aria-labelledby="about-title" hidden>
+        <div class="about-layout">
+          <div class="about-mark"><img src="assets/images/Profile.jpeg" alt="Ivana Miranda, artista plástica" /><p>Artista Plástica<br />Brasil, 2026</p></div>
+          <div class="about-copy">
+            <p class="eyebrow">Sobre a artista</p>
+            <h1 id="about-title">"A arte consiste em uma preparação para a vida."</h1>
+            <p>Sou Ivana Miranda, artista plástica. Minhas obras partem da viviêcia: o corpo, as lembranças e as transformações da vida.</p>
+            <h2>Sobre minhas obras</h2>
+            <p>No meu ateliê, o trabalho se faz entre camadas, texturas e formas. Gosto de usar a pintura e a escultura para traduzir sentimentos e vivências, misturando o que é denso com o que é delicado. Crio obras que falam de transição e recomeço, buscando transformar o tempo e a memória em cor e matéria.</p>
+            <h2>Exposição selecionada</h2>
+            <ul class="exhibitions"><li>2026 — <em>A ARTE DE SER HUMANO — RM Exhibition: The Human Behind the Artist</em>, mostra coletiva, FAAUSP, São Paulo</li>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="view text-view" aria-labelledby="contact-title" hidden>
+        <div class="contact-layout">
+          <div class="contact-content"><p class="eyebrow">Contato</p><h1 id="contact-title">Vamos conversar.</h1><p>Para obras, projetos, colaborações ou convites, entre em contato.</p><div class="social-links"><a href="https://www.instagram.com/ivanatmf" target="_blank" rel="noopener">Instagram ↗</a><a href="mailto:ivanafernandesm@gmail.com">E-mail ↗</a></div></div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-title">
+      <button class="lightbox-close" type="button" aria-label="Fechar visualização">×</button>
+      <div class="lightbox-content"><div class="lightbox-image-wrap"><img id="lightbox-image" src="" alt="" /></div><div class="lightbox-details"><p id="lightbox-category" class="eyebrow"></p><h2 id="lightbox-title"></h2><p id="lightbox-technique"></p><p id="lightbox-description" hidden></p></div></div>
+    </dialog>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
