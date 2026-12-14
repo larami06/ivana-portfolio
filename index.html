@@ -1,70 +1,155 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfólio artístico de Ivana Miranda." />
-    <title>Ivana Miranda. — Artista Visual</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-  </head>
-  <body>
-    <header class="site-header" id="topo">
-      <a class="brand" href="#obras" aria-label="Ir para todas as obras">Ivana Miranda</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">
-        <span class="sr-only">Abrir menu</span><span></span><span></span>
-      </button>
-      <nav id="main-navigation" class="main-nav" aria-label="Navegação principal">
-        <a class="nav-link is-active" href="#obras" data-view="gallery" data-filter="Todos">Todas as Obras</a>
-        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Tinta a Óleo">Tinta a Óleo</a>
-        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Aquarela">Aquarela</a>
-        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Desenho">Desenho</a>
-        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Tinta Acrílica">Tinta Acrílica</a>
-        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Guache">Guache</a>
-        <a class="nav-link" href="#obras" data-view="gallery" data-filter="Escultura">Escultura</a>
-        <a class="nav-link" href="#sobre" data-view="about">Sobre Mim</a>
-        <a class="nav-link" href="#contato" data-view="contact">Contato</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ivana Miranda — Artista Visual</title>
+  <meta name="claude:search" content="Portfólio de artista visual em uma única página, com galeria por seções e detalhes de cada obra ao clicar. Visual em tons de mata, urucum e papel, com faixas geométricas e animações de rolagem." />
+  <meta name="description" content="Portfólio artístico de Ivana Miranda." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <a class="marca" href="#inicio">Ivana Miranda</a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu"><span class="sr-only">Abrir menu</span><i></i><i></i></button>
+    <nav id="menu" class="menu" aria-label="Navegação principal">
+      <a href="#terra">Terra</a>
+      <a href="#retratos">Retratos</a>
+      <a href="#abstrato">Abstrato</a>
+      <a href="#aquarela">Aquarela</a>
+      <a href="#desenhos">Desenhos</a>
+      <a href="#acrilica">Tinta Acrílica</a>
+      <a href="#paisagens">Paisagens</a>
+      <a href="#escultura">Escultura</a>
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="destaque">
+      <div class="destaque-fundo" aria-hidden="true"></div>
+      <figure class="moldura">
+        <button type="button" class="obra" data-id="39" aria-label="Ver detalhes de Faixa de urucum na espreita">
+          <img src="assets/images/Faixa de urucum na espreita - Oleo.jpeg" width="958" height="1280" alt="Faixa de urucum na espreita: rosto de mulher indígena com faixa vermelha sobre os olhos" />
+        </button>
+      </figure>
+      <div class="destaque-texto">
+        <p class="eyebrow">Obra em destaque</p>
+        <h1>Faixa de urucum <em>na espreita</em></h1>
+        <p>Tinta a óleo sobre tela, 2026</p>
+        <button type="button" class="botao obra-link" data-id="39">Ver detalhes</button>
+      </div>
+    </section>
+    <div class="faixa" aria-hidden="true"></div>
+    <section id="terra" class="colecao colecao--terra" aria-labelledby="t-terra">
+      <header class="titulo reveal">
+        <p class="eyebrow">Povos originários</p>
+        <h2 id="t-terra">Terra, Resistência &amp; Liberdade</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="terra"></div>
+    </section>
+    <section id="retratos" class="colecao colecao--retratos" aria-labelledby="t-retratos">
+      <header class="titulo reveal">
+        <p class="eyebrow">Rostos, presença e olhar</p>
+        <h2 id="t-retratos">Retratos</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="retratos"></div>
+    </section>
+    <section id="abstrato" class="colecao colecao--abstrato" aria-labelledby="t-abstrato">
+      <header class="titulo reveal">
+        <p class="eyebrow">Cor, forma e ritmo</p>
+        <h2 id="t-abstrato">Abstrato</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="abstrato"></div>
+    </section>
+    <section id="aquarela" class="colecao colecao--aquarela" aria-labelledby="t-aquarela">
+      <header class="titulo reveal">
+        <p class="eyebrow">Transparências</p>
+        <h2 id="t-aquarela">Aquarela</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="aquarela"></div>
+    </section>
+    <section id="desenhos" class="colecao colecao--desenhos" aria-labelledby="t-desenhos">
+      <header class="titulo reveal">
+        <p class="eyebrow">Grafite sobre papel</p>
+        <h2 id="t-desenhos">Desenhos</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="desenhos"></div>
+    </section>
+    <section id="acrilica" class="colecao colecao--acrilica" aria-labelledby="t-acrilica">
+      <header class="titulo reveal">
+        <p class="eyebrow">Camadas e gesto</p>
+        <h2 id="t-acrilica">Tinta Acrílica</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="acrilica"></div>
+    </section>
+    <section id="paisagens" class="colecao colecao--paisagens" aria-labelledby="t-paisagens">
+      <header class="titulo reveal">
+        <p class="eyebrow">Óleo e guache</p>
+        <h2 id="t-paisagens">Paisagens &amp; Naturezas</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="paisagens"></div>
+    </section>
+    <section id="escultura" class="colecao colecao--escultura" aria-labelledby="t-escultura">
+      <header class="titulo reveal">
+        <p class="eyebrow">Barro, forma e matéria</p>
+        <h2 id="t-escultura">Escultura &amp; Cerâmica</h2>
+        <div class="grafismo" aria-hidden="true"></div>
+      </header>
+      <div class="grade" data-section="escultura"></div>
+    </section>
 
-    <main>
-      <section id="obras" class="view gallery-view is-visible" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="eyebrow">Seleção de trabalhos</p>
-          <h1 id="gallery-title">Todas as Obras</h1>
-          <p id="results-count" class="results-count" aria-live="polite"></p>
+    <section id="sobre" class="sobre" aria-labelledby="t-sobre">
+      <figure class="sobre-foto reveal"><img src="assets/images/Foto-sobre-mim.jpg" width="677" height="912" alt="Ivana Miranda, artista plástica" loading="lazy" /></figure>
+      <div class="sobre-texto reveal">
+        <p class="eyebrow">Sobre a artista</p>
+        <h2 id="t-sobre">“A arte consiste em uma preparação para a vida.”</h2>
+        <p>Sou Ivana Miranda, artista plástica. Minhas obras partem da vivência: o corpo, as lembranças e as transformações da vida.</p>
+        <h3>Sobre minhas obras</h3>
+        <p>Meu trabalho nasce do vínculo com a ancestralidade e da valorização da cultura tradicional originária brasileira, com um olhar atento para retratos de povos indígenas, corpos, símbolos e a força da matéria bruta.</p>
+        <p>Na pintura, busco a presença e a delicadeza de cada traço como memória e identidade. Na cerâmica, o contato direto com a terra dá forma, volume e permanência a histórias que pulsam na matéria. Hoje, meu desejo é levar essa potência para além das fronteiras do Brasil.</p>
+        <p>Ao olhar para cada peça, convido você a fazer uma pausa e reconhecer a origem e a sabedoria dos povos indígenas, guardiões desta terra, para descobrirmos juntos um Brasil mais profundo e verdadeiro.</p>
+        <h3>Exposição selecionada</h3>
+        <ul class="exposicoes"><li>2026 — <em>A ARTE DE SER HUMANO — RM Exhibition: The Human Behind the Artist</em>, mostra coletiva, FAAUSP, São Paulo</li></ul>
+      </div>
+    </section>
+    <section id="contato" class="contato" aria-labelledby="t-contato">
+      <div class="reveal">
+        <p class="eyebrow">Contato</p>
+        <h2 id="t-contato">Vamos conversar.</h2>
+        <p>Para obras, projetos, colaborações ou convites, entre em contato.</p>
+        <div class="redes">
+          <a href="https://www.instagram.com/ivanatmf" target="_blank" rel="noopener">Instagram @ivanatmf ↗</a>
+          <a href="mailto:ivanafernandesm@gmail.com">ivanafernandesm@gmail.com</a>
         </div>
-        <div id="gallery" class="gallery" aria-live="polite"></div>
-      </section>
-
-      <section id="sobre" class="view text-view" aria-labelledby="about-title" hidden>
-        <div class="about-layout">
-          <div class="about-mark"><img src="assets/images/Profile.jpeg" alt="Ivana Miranda, artista plástica" /><p>Artista Plástica<br />Brasil, 2026</p></div>
-          <div class="about-copy">
-            <p class="eyebrow">Sobre a artista</p>
-            <h1 id="about-title">"A arte consiste em uma preparação para a vida."</h1>
-            <p>Sou Ivana Miranda, artista plástica. Minhas obras partem da viviêcia: o corpo, as lembranças e as transformações da vida.</p>
-            <h2>Sobre minhas obras</h2>
-            <p>No meu ateliê, o trabalho se faz entre camadas, texturas e formas. Gosto de usar a pintura e a escultura para traduzir sentimentos e vivências, misturando o que é denso com o que é delicado. Crio obras que falam de transição e recomeço, buscando transformar o tempo e a memória em cor e matéria.</p>
-            <h2>Exposição selecionada</h2>
-            <ul class="exhibitions"><li>2026 — <em>A ARTE DE SER HUMANO — RM Exhibition: The Human Behind the Artist</em>, mostra coletiva, FAAUSP, São Paulo</li>
-          </div>
-        </div>
-      </section>
-
-      <section id="contato" class="view text-view" aria-labelledby="contact-title" hidden>
-        <div class="contact-layout">
-          <div class="contact-content"><p class="eyebrow">Contato</p><h1 id="contact-title">Vamos conversar.</h1><p>Para obras, projetos, colaborações ou convites, entre em contato.</p><div class="social-links"><a href="https://www.instagram.com/ivanatmf" target="_blank" rel="noopener">Instagram ↗</a><a href="mailto:ivanafernandesm@gmail.com">E-mail ↗</a></div></div>
-        </div>
-      </section>
-    </main>
-
-    <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-title">
-      <button class="lightbox-close" type="button" aria-label="Fechar visualização">×</button>
-      <div class="lightbox-content"><div class="lightbox-image-wrap"><img id="lightbox-image" src="" alt="" /></div><div class="lightbox-details"><p id="lightbox-category" class="eyebrow"></p><h2 id="lightbox-title"></h2><p id="lightbox-technique"></p><p id="lightbox-description" hidden></p></div></div>
-    </dialog>
-    <script src="assets/js/main.js"></script>
-  </body>
+      </div>
+    </section>
+  </main>
+  <div class="faixa" aria-hidden="true"></div>
+  <dialog class="lightbox" aria-labelledby="lb-titulo">
+    <button class="lb-fechar" type="button" aria-label="Fechar">×</button>
+    <div class="lb-corpo">
+      <div class="lb-imagem"><img src="" alt="" /></div>
+      <div class="lb-info">
+        <p class="eyebrow" id="lb-categoria"></p>
+        <h2 id="lb-titulo"></h2>
+        <p id="lb-tecnica"></p>
+        <p id="lb-descricao"></p>
+        <div class="lb-nav"><button type="button" data-passo="-1">← Anterior</button><button type="button" data-passo="1">Próxima →</button></div>
+      </div>
+    </div>
+  </dialog>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
